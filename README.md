@@ -1,10 +1,8 @@
-# Roblox story shorts with Google Antigravity
+# In This Town — Roblox Video Free Skill
 
-A free Google Antigravity skill for making vertical Roblox story shorts in the style of the viral "In this town, ..." videos:
-a narrator tells a strange little story, and real Roblox characters act it out in real Roblox places.
+A free **Google Antigravity** skill for creating viral-style vertical (9:16) Roblox story shorts (*"In this town, ..."*): a narrator tells a strange little story, and real Roblox characters act it out in real Roblox places.
 
-Antigravity drives Roblox Studio itself. It builds the places, dresses the characters, plans every camera move to the spoken words, renders the
-video frame by frame and adds voice and captions. No AI video generator is involved: everything you see is real Roblox, made by code you own.
+Antigravity drives Roblox Studio directly over MCP—building places, dressing characters, syncing camera moves to spoken words, rendering frame by frame, and assembling voice + captions. **No AI video generator is used**: everything is real Roblox, powered by code you own.
 
 The skill is a foundation, not a template. Your story, your characters and your style stay your own.
 
