@@ -1,4 +1,4 @@
-# In This Town — Roblox Video Free Skill
+﻿# In This Town — Roblox Video Free Skill
 
 A free **Google Antigravity** skill for creating viral-style vertical (9:16) Roblox story shorts (*"In this town, ..."*): a narrator tells a strange little story, and real Roblox characters act it out in real Roblox places.
 
@@ -91,3 +91,6 @@ In the author's runs, once the toolkit existed, a 74 s video with 4 places took 
 ## License
 MIT (see `LICENSE`). Roblox and Roblox Studio are trademarks of Roblox Corporation; this project is not affiliated with Roblox.
 Roblox allows creators to make and monetize videos of Roblox content (check its current terms).
+
+## Credits
+Adapted and converted for **Google Antigravity** from the original repository: [https://github.com/laSenu/roblox-in-this-town](https://github.com/laSenu/roblox-in-this-town).
