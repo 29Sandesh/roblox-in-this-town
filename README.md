@@ -1,9 +1,9 @@
-# Roblox story shorts with Claude Code
+# Roblox story shorts with Google Antigravity
 
-A free Claude Code skill for making vertical Roblox story shorts in the style of the viral "In this town, ..." videos:
+A free Google Antigravity skill for making vertical Roblox story shorts in the style of the viral "In this town, ..." videos:
 a narrator tells a strange little story, and real Roblox characters act it out in real Roblox places.
 
-Claude drives Roblox Studio itself. It builds the places, dresses the characters, plans every camera move to the spoken words, renders the
+Antigravity drives Roblox Studio itself. It builds the places, dresses the characters, plans every camera move to the spoken words, renders the
 video frame by frame and adds voice and captions. No AI video generator is involved: everything you see is real Roblox, made by code you own.
 
 The skill is a foundation, not a template. Your story, your characters and your style stay your own.
@@ -18,29 +18,29 @@ The skill is a foundation, not a template. Your story, your characters and your 
 - **A style menu instead of one look.** Options for tone, world, faces, camera, captions, voice, graphics and sound. Pick what you like;
   everything you do not choose stays on tested defaults.
 
-What it does **not** give you: ready-made code, characters or maps. It is knowledge: Claude writes your toolkit with you in the first
+What it does **not** give you: ready-made code, characters or maps. It is knowledge: Antigravity writes your toolkit with you in the first
 session (see below), guided step by step, with code for the spots where things silently go wrong.
 
 ## What you need
-- [Claude Code](https://claude.com/claude-code)
-- Roblox Studio with its built-in MCP server connected to Claude Code
+- Google Antigravity
+- Roblox Studio with its built-in MCP server connected to Antigravity
   (Studio's Assistant settings, "MCP Servers"; see [Roblox's guide](https://create.roblox.com/docs/studio/mcp))
 - Python 3.10+ and ffmpeg
 - Tested on Windows.
 
 ## Install
-Copy this folder to `~/.claude/skills/roblox-in-this-town/` (or into your project's `.claude/skills/`). Then tell Claude:
+Copy this folder to `~/.gemini/config/skills/roblox-in-this-town/` (or into your project's `.gemini/skills/`). Then tell Antigravity:
 *"Help me make Roblox story shorts"*, or paste your story: *"Make an In This Town short: In this town, ..."*.
 
 ## What happens
-**The first time (once):** Claude checks your setup and builds your own small toolkit in your project folder: the Studio connection,
+**The first time (once):** Antigravity checks your setup and builds your own small toolkit in your project folder: the Studio connection,
 place builders, characters, a face set, the camera, the render loop, voice, assembly and a quality report. You choose your style from the
 menu and your channel's hero from a few options. This first session is long (expect several hours), but you only do it once.
 
 **Every video:**
-1. You bring the story. Claude shapes it into a script with the structure of the hits and changes nothing without your yes.
+1. You bring the story. Antigravity shapes it into a script with the structure of the hits and changes nothing without your yes.
 2. Voice: a free local text-to-speech voice, or your own recording. The spoken words become the clock of the whole video.
-3. Claude plans and renders the **first place only** (5-15 s) and shows it to you.
+3. Antigravity plans and renders the **first place only** (5-15 s) and shows it to you.
 4. After your yes, it does the rest, checks the finished video against measured numbers and shows it to you.
 
 In the author's runs, once the toolkit existed, a 74 s video with 4 places took 30 minutes to the first approval and 76 minutes in total
@@ -48,7 +48,7 @@ In the author's runs, once the toolkit existed, a 74 s video with 4 places took 
 
 ## Good to know
 - While frames render (15-35 minutes per video), Roblox Studio has to stay visible on screen; a covered window gives empty frames.
-- The first session uses a lot of Claude usage; plan it for a day with room in your plan's limits.
+- The first session uses a lot of token usage; plan it for a day with room in your plan's limits.
 - The free local voice and the word timing download their models on first use (a few hundred MB).
 - In your place file, set `StarterPlayer > AvatarJointUpgrade` to Disabled once by hand (in the Properties window); code poses need it.
 

@@ -7,7 +7,7 @@ what is easy to miss are the Studio-specific traps below. Structure, languages a
 the four ideas of section 0 hold (or you have a better reason).
 
 ## 0. Architecture (why it is built this way)
-- **Claude plans, scripts execute.** A video has thousands of frames; posing and capturing them must run in a script loop, never one tool
+- **Antigravity plans, scripts execute.** A video has thousands of frames; posing and capturing them must run in a script loop, never one tool
   call per frame from you (that would cost millions of tokens).
 - **Everything is code and files.** Places, cast, plan: all rebuilt from files in minutes. Studio can crash (graphics driver resets happen);
   `_G` state is gone after a restart, so a "load everything" command must exist.
@@ -33,8 +33,8 @@ under each picture, so one look shows a whole place.
 ## 1. Talking to Roblox Studio
 Roblox Studio ships an MCP server (`StudioMCP`; on Windows in `%LOCALAPPDATA%\Roblox\Versions\<newest>\StudioMCP.exe`). Its tools:
 `list_roblox_studios`, `execute_luau` (code, datamodel_type "Edit"), `screen_capture` (returns a JPEG of the viewport; optional
-`camera_position` + `look_at_position`). Connect Claude to it in Studio's Assistant settings ("MCP Servers"; Roblox's guide:
-create.roblox.com/docs/studio/mcp). Claude's own MCP connection is fine for setup and checks; loops need a script client:
+`camera_position` + `look_at_position`). Connect Antigravity to it in Studio's Assistant settings ("MCP Servers"; Roblox's guide:
+create.roblox.com/docs/studio/mcp). Antigravity's own MCP connection is fine for setup and checks; loops need a script client:
 ```python
 p = subprocess.Popen([mcp_path], stdin=PIPE, stdout=PIPE)          # JSON-RPC 2.0, one JSON object per line
 rpc("initialize", {"protocolVersion": "2025-03-26", "capabilities": {}, "clientInfo": {"name": "client", "version": "1"}})
