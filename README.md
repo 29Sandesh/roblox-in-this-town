@@ -19,16 +19,32 @@ The skill is a foundation, not a template. Your story, your characters and your 
 What it does **not** give you: ready-made code, characters or maps. It is knowledge: Antigravity writes your toolkit with you in the first
 session (see below), guided step by step, with code for the spots where things silently go wrong.
 
-## What you need
-- Google Antigravity
-- Roblox Studio with its built-in MCP server connected to Antigravity
-  (Studio's Assistant settings, "MCP Servers"; see [Roblox's guide](https://create.roblox.com/docs/studio/mcp))
-- Python 3.10+ and ffmpeg
-- Tested on Windows.
+## Quick Start
 
-## Install
-Copy this folder to `~/.gemini/config/skills/roblox-in-this-town/` (or into your project's `.gemini/skills/`). Then tell Antigravity:
-*"Help me make Roblox story shorts"*, or paste your story: *"Make an In This Town short: In this town, ..."*.
+1. **Install the skill**
+   Copy this folder to your global Antigravity skills directory:
+   ```text
+   ~/.gemini/config/skills/roblox-in-this-town/
+   ```
+   *(Or place it in your project's `.gemini/skills/roblox-in-this-town/` folder.)*
+
+2. **Connect Roblox Studio**
+   Enable Roblox Studio's built-in MCP server in **Assistant Settings → MCP Servers** ([Roblox MCP Guide](https://create.roblox.com/docs/studio/mcp)) and set `StarterPlayer > AvatarJointUpgrade` to `Disabled` in your place file.
+
+3. **Start creating**
+   Open Antigravity and say:
+   - *"Help me make Roblox story shorts"*
+   - *"Make an In This Town short: In this town, nobody is allowed to look up after midnight..."*
+
+## Requirements
+| Requirement | Purpose |
+|---|---|
+| **Google Antigravity** | Drives the workflow, planning, and Roblox Studio MCP |
+| **Roblox Studio + MCP** | Renders scenes, poses characters, and captures frames |
+| **Python 3.10+** | Runs the local render loop, plan resolver, and voice tools |
+| **ffmpeg** | Assembles frames, audio, captions, and 9:16 video output |
+
+*(Tested on Windows.)*
 
 ## What happens
 **The first time (once):** Antigravity checks your setup and builds your own small toolkit in your project folder: the Studio connection,

@@ -3,11 +3,16 @@ name: roblox-in-this-town
 description: Know-how and workflow for making viral-quality vertical (9:16) narrated Roblox story shorts ("In this town, ...") and similar with Google Antigravity driving Roblox Studio over MCP - what goes viral and what does not (measured), how to build places, characters, faces, acting, camera moves, effects, voice, captions and quality checks, and the known pitfalls with their fixes. Use when the user wants to make Roblox story videos, an "In this town" short, a Roblox TikTok/YouTube Short with narration, or asks how such videos are made. The user brings the story and their style; this skill gives the technical foundation and measured defaults so the production does not hold the story back.
 ---
 
-# Roblox story shorts ("In this town, ...")
+# In This Town — Roblox Video Free Skill
 
-This skill is knowledge and a workflow, not a template. It tells you what viral Roblox story shorts have in common, what to avoid,
-how to build every piece, and where things silently go wrong. You build the user's own tools, places, characters and faces with them,
-in their style. Nothing here should make two users' videos look the same.
+This skill is knowledge and a workflow, not a template. It tells you what viral Roblox story shorts have in common, what to avoid, how to build every piece, and where things silently go wrong. You build the user's own tools, places, characters, and faces with them, in their style. Nothing here should make two users' videos look the same.
+
+## Pre-Flight Checklist (Run First)
+Before starting a new project, verify:
+1. **Roblox Studio MCP**: Built-in MCP server connected to Antigravity (Studio → Assistant settings → MCP Servers; see `create.roblox.com/docs/studio/mcp`).
+2. **Place File**: Saved under a clear name with `StarterPlayer.AvatarJointUpgrade = Disabled` (code poses require classic joints).
+3. **Local Tools**: Python 3.10+ and `ffmpeg` available on `PATH`.
+4. **Existing Toolkit**: If `TOOLS.md` already exists in the user's project folder, read it and skip setup.
 
 ## Principles
 1. **The story is king.** Hits share a production baseline (`references/viral_patterns.md`); the story decides. Protect the baseline, help
