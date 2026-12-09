@@ -8,7 +8,7 @@ The skill is a foundation, not a template. Your story, your characters and your 
 
 ## 🎬 60-Second Demo Short ("In This Town, Saying Your Name Makes You Drop Flat!")
 
-Watch a full **60-second vertical (9:16) Roblox-style story short** rendered with our upgraded **[town-story-engine](https://github.com/29Sandesh/town-story-engine)** Antigravity skill (bundled Roblox avatars, spring-physics animation, multi-set scenes, foley, SFX, and viral one-word captions):
+Watch a full **vertical (9:16) Roblox-style story short** (60-second story finished at **1.2x viral Shorts speed (~49s)** with the classic *"In This Town"* background theme and youthful narrator voice), rendered with our upgraded **[town-story-engine](https://github.com/29Sandesh/town-story-engine)** Antigravity skill (bundled Roblox avatars, spring-physics animation, multi-set scenes, foley, SFX, and viral one-word captions):
 
 <p align="center">
   <a href="docs/demo/in-this-town-60s.mp4"><img src="docs/demo/in-this-town-preview.gif" alt="Preview of the 60s In This Town story short (click to watch with sound)" width="300"></a>
