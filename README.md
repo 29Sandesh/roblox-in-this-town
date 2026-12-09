@@ -6,6 +6,16 @@ Antigravity drives Roblox Studio directly over MCP—building places, dressing c
 
 The skill is a foundation, not a template. Your story, your characters and your style stay your own.
 
+## 🎬 60-Second Demo Short ("In This Town, Nobody Opens The Red Door")
+
+Watch a full **60-second vertical (9:16) Roblox-style story short** following the skill's measured pacing, R6 blocky characters, expressive faces, player-camera travel, narration, synced captions, and sound design:
+
+<p align="center">
+  <a href="docs/demo/in-this-town-60s.mp4"><img src="docs/demo/in-this-town-preview.gif" alt="Preview of the 60s In This Town story short (click to watch with sound)" width="300"></a>
+</p>
+
+**[▶ Watch the full 60s Demo Video with sound (in-this-town-60s.mp4)](docs/demo/in-this-town-60s.mp4)**
+
 ## What you get instead of starting from zero
 - **The traps, already solved.** About 75 problems that cost hours to find: flickering bodies, blurry characters, the camera inside a tree,
   captions out of sync, hidden scripts in free models, faces that render blocky, hair that silently disappears. Each with the fix.
