@@ -6,9 +6,9 @@ Antigravity drives Roblox Studio directly over MCP—building places, dressing c
 
 The skill is a foundation, not a template. Your story, your characters and your style stay your own.
 
-## 🎬 60-Second Demo Short ("In This Town, Nobody Opens The Red Door")
+## 🎬 60-Second Demo Short ("In This Town, Saying Your Name Makes You Drop Flat!")
 
-Watch a full **60-second vertical (9:16) Roblox-style story short** following the skill's measured pacing, R6 blocky characters, expressive faces, player-camera travel, narration, synced captions, and sound design:
+Watch a full **60-second vertical (9:16) Roblox-style story short** rendered with our upgraded **[town-story-engine](https://github.com/29Sandesh/town-story-engine)** Antigravity skill (bundled Roblox avatars, spring-physics animation, multi-set scenes, foley, SFX, and viral one-word captions):
 
 <p align="center">
   <a href="docs/demo/in-this-town-60s.mp4"><img src="docs/demo/in-this-town-preview.gif" alt="Preview of the 60s In This Town story short (click to watch with sound)" width="300"></a>
