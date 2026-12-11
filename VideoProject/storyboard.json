@@ -1,0 +1,78 @@
+{
+  "title": "The Town Where Shadows Run Late",
+  "series": "In This Town",
+  "durationSeconds": 60,
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "narratorVoice": "Samantha",
+  "narrationRate": 190,
+  "clips": [
+    {
+      "number": 1,
+      "narration": "In this town, everyone’s shadow acts out what they will do five minutes later. Dad’s shadow grabs the mailbox. Mom’s shadow starts dinner.",
+      "shots": [
+        {"start": 0.0, "end": 1.5, "framing": "wide", "move": "push", "focus": [-1.0, 2.8, -2.0], "action": "Rise over candy-bright cottages as blocky families step onto lawns; everyone casts a dark decal-like shadow."},
+        {"start": 1.5, "end": 3.5, "framing": "medium", "move": "static", "focus": [-4.0, 2.4, 0.0], "action": "Dad stands by his mailbox while his visible shadow independently reaches forward and opens it."},
+        {"start": 3.5, "end": 5.5, "framing": "close", "move": "punch", "focus": [-4.2, 3.0, 0.2], "action": "Dad and his real hand point toward the mailbox while the shadow throws it open again before he moves."},
+        {"start": 5.5, "end": 7.5, "framing": "medium", "move": "trackRight", "focus": [3.7, 2.6, -1.0], "action": "Mom appears inside the lawn-side kitchen window holding a spoon; her shadow is already carrying a pot toward the dining table."},
+        {"start": 7.5, "end": 10.0, "framing": "wide", "move": "push", "focus": [0.8, 2.5, 0.0], "action": "Dad watches Mom’s shadow begin dinner as Green Hat Kid looks at his feet and finds no shadow."}
+      ]
+    },
+    {
+      "number": 2,
+      "narration": "The mayor’s shadow checks traffic. Kids’ shadows sprint to school. Neighbors spot spoiled picnics before they happen.",
+      "shots": [
+        {"start": 0.0, "end": 2.0, "framing": "low", "move": "static", "focus": [-2.8, 2.7, 0.0], "action": "Mayor stands beside a crosswalk while his shadow rushes ahead, holds up a stop paddle, and checks both sides of the road."},
+        {"start": 2.0, "end": 4.0, "framing": "wide", "move": "trackRight", "focus": [1.5, 2.5, -1.0], "action": "Three kids run toward school while their shadows sprint through the gate ahead of them."},
+        {"start": 4.0, "end": 5.5, "framing": "medium", "move": "push", "focus": [0.0, 2.8, 0.5], "action": "Green Hat Kid watches the shadow-predicted school rush while walking beside friends."},
+        {"start": 5.5, "end": 7.5, "framing": "medium", "move": "trackLeft", "focus": [5.0, 2.5, -1.5], "action": "Neighbor carries a picnic basket while his shadow spins a plate off the table and catches a sandwich before it falls."},
+        {"start": 7.5, "end": 10.0, "framing": "wide", "move": "overheadPush", "focus": [5.2, 1.8, -1.4], "action": "The real picnic later spoils as ants cover the table exactly as the neighbor’s shadow predicted."}
+      ]
+    },
+    {
+      "number": 3,
+      "narration": "But I was different. I had no shadow. No warnings, no future, no clue when trouble was coming.",
+      "shots": [
+        {"start": 0.0, "end": 1.8, "framing": "medium", "move": "push", "focus": [0.0, 2.5, 0.0], "action": "Green Hat Kid stands alone in the town square while other kids and their shadows walk past behind him."},
+        {"start": 1.8, "end": 3.8, "framing": "overhead", "move": "static", "focus": [0.0, 0.3, 0.0], "action": "Look down at his empty feet and the dark shadows belonging to every surrounding child."},
+        {"start": 3.8, "end": 6.0, "framing": "close", "move": "punch", "focus": [0.0, 2.5, 0.0], "action": "He tilts his blocky head toward the ground and taps the empty spot beside his shoes."},
+        {"start": 6.0, "end": 8.0, "framing": "medium", "move": "trackLeft", "focus": [-1.8, 2.2, -0.5], "distance": 18.5, "action": "A classmate’s shadow picks up a falling sign as the real sign begins to tilt; Green Hat Kid has no prediction."},
+        {"start": 8.0, "end": 10.0, "framing": "close", "move": "push", "focus": [0.0, 2.7, 0.0], "action": "Green Hat Kid turns toward the empty place beneath him, realizing danger can arrive without warning."}
+      ]
+    },
+    {
+      "number": 4,
+      "narration": "Everyone teased me. Even my shadowless feet looked wrong. Then the mayor shouted, ‘Bus! Disaster!’ His shadow hadn’t predicted it.",
+      "shots": [
+        {"start": 0.0, "end": 2.0, "framing": "medium", "move": "trackLeft", "focus": [0.0, 2.2, 0.0], "action": "Kids point at Green Hat Kid’s feet and laugh as his blocky body walks away."},
+        {"start": 2.0, "end": 4.0, "framing": "close", "move": "static", "focus": [0.0, 0.4, 0.0], "action": "Camera closes on the empty ground beside his shoes."},
+        {"start": 4.0, "end": 6.0, "framing": "low", "move": "push", "focus": [-1.8, 2.8, 0.0], "action": "Mayor spots the runaway bus, raises both blocky arms and shouts with no spoken dialogue."},
+        {"start": 6.0, "end": 8.0, "framing": "medium", "move": "trackFast", "focus": [3.2, 2.0, 0.0], "action": "Yellow blocky town bus races downhill; driver holds the wheel as it swerves toward the crossing."},
+        {"start": 8.0, "end": 10.0, "framing": "wide", "move": "static", "focus": [0.0, 2.8, 0.0], "action": "Mayor notices his shadow is turned toward the diner, not the incoming bus, as the bus approaches."}
+      ]
+    },
+    {
+      "number": 5,
+      "narration": "I noticed its shadow crawling backward. It was late! I jumped into the street, pulled the crossing lever, and stopped the bus.",
+      "shots": [
+        {"start": 0.0, "end": 2.0, "framing": "close", "move": "static", "focus": [-1.8, 0.7, 0.0], "action": "Green Hat Kid sees the mayor’s shadow crawl backward across the pavement while its real owner watches the bus."},
+        {"start": 2.0, "end": 3.5, "framing": "medium", "move": "push", "focus": [-1.5, 2.4, 0.0], "action": "Green Hat Kid recognizes the delay and points toward the red crossing lever."},
+        {"start": 3.5, "end": 5.5, "framing": "medium", "move": "trackRight", "focus": [0.2, 2.0, 0.0], "action": "He jumps across the wet road as the yellow bus barrels toward the empty crossing."},
+        {"start": 5.5, "end": 7.5, "framing": "close", "move": "punch", "focus": [1.5, 2.2, 0.0], "action": "He grabs the lever with both blocky arms and pulls it down through the rain."},
+        {"start": 7.5, "end": 10.0, "framing": "wide", "move": "static", "focus": [0.5, 2.5, 0.0], "action": "Barrier arms slam down as the bus skids to a stop inches before the crossing."}
+      ]
+    },
+    {
+      "number": 6,
+      "narration": "The town cheered. My shadow finally appeared. It pointed backward, not forward. I had my own time.",
+      "shots": [
+        {"start": 0.0, "end": 2.0, "framing": "wide", "move": "static", "focus": [0.0, 2.8, 0.0], "action": "Neighbors and kids cheer around Green Hat Kid as the bus driver lifts both arms in relief."},
+        {"start": 2.0, "end": 4.0, "framing": "medium", "move": "push", "focus": [0.0, 2.3, 0.0], "action": "He looks down as a golden shadow suddenly appears beneath his shoes."},
+        {"start": 4.0, "end": 6.0, "framing": "overhead", "move": "overheadPush", "focus": [0.0, 0.2, 0.0], "action": "The shadow turns backward and stretches toward his tiny childhood footprints on the pavement."},
+        {"start": 6.0, "end": 8.0, "framing": "close", "move": "static", "focus": [0.0, 2.6, 0.0], "action": "He smiles at the old footprints, then lifts his head toward the newly peaceful town."},
+        {"start": 8.0, "end": 10.0, "framing": "wide", "move": "push", "focus": [0.0, 2.6, -1.0], "action": "Green Hat Kid stands beside colorful cottages as his unusual backward shadow points down the quiet road."}
+      ]
+    }
+  ]
+}
